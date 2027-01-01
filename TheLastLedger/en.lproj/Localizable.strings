@@ -1,0 +1,142 @@
+"action_add" = "Add";
+"action_cancel" = "Cancel";
+"action_check_update" = "Check for Updates";
+"action_clear" = "Clear";
+"action_clear_all" = "Clear Cache";
+"action_clear_trans_cache" = "Clear Translation Cache";
+"action_clear_web_cache" = "Clear Web Cache";
+"action_delete" = "Delete";
+"action_done" = "Done";
+"action_exit_fullscreen" = "Exit Fullscreen";
+"action_export_backup" = "Export Backup (JSON)";
+"action_import_backup" = "Import Backup (JSON)";
+"action_prepare_share" = "Prepare Share File";
+"action_probe_engines" = "Test Engine Connectivity";
+"action_probe_origins" = "Test Origin Speed";
+"action_restore" = "Restore";
+"action_retry" = "Retry";
+"action_save" = "Save";
+"action_save_deeplx" = "Save Endpoint";
+"action_share_backup" = "Share Backup File";
+"action_sync_update" = "Sync Latest Now";
+"action_update" = "Update";
+
+"appearance_dark" = "Dark";
+"appearance_light" = "Light";
+"appearance_system" = "System";
+
+"confirm_clear_trans_msg" = "Cached online translations will be removed. Your custom glossary is preserved.";
+"confirm_clear_trans_title" = "Clear Translation Cache?";
+"confirm_clear_web_msg" = "Downloaded web updates and cached translations will be removed and reset to the bundled 1598 baseline.";
+"confirm_clear_web_title" = "Clear Offline Web Cache?";
+"confirm_import_msg" = "Backup from %@ contains %d progress keys and %d custom glossary entries. Restoring will replace current local data.";
+"confirm_import_title" = "Restore Backup?";
+
+"desc_backup_cross_platform" = "JSON backups are compatible with both the Android and iOS editions of The Last Ledger.";
+"desc_icon_ios26" = "Switchable layered Clear/Liquid Glass icons are designed for iOS 26+ Home Screen.";
+"desc_live_online" = "Loads live web content directly from the selected origin with automatic fallback.";
+"desc_local_snapshot" = "Loads fast from local offline assets via an internal custom scheme with zero latency.";
+"desc_translation_priority" = "Priority: Custom Glossary → Built-in 1,327-entry dictionary → Disk cache → Selected online engine.";
+
+"engine_auto" = "Smart Auto (Builtin + Fallback)";
+"engine_builtin" = "Built-in Dictionary Only";
+"engine_deeplx" = "DeepLX (Custom Endpoint)";
+"engine_frosted_glass" = "Frosted Glass (iOS 18)";
+"engine_google" = "Google Translate";
+"engine_liquid_glass" = "Liquid Glass (iOS 26+)";
+"engine_mymemory" = "MyMemory";
+"engine_off" = "Disabled";
+"engine_youdao" = "Youdao Translate";
+
+"glossary_add_header" = "Add or Edit Entry";
+"glossary_empty_desc" = "Add custom translations to override built-in and online engines.";
+"glossary_empty_title" = "No Custom Entries";
+"glossary_entries_header" = "Saved Entries (%d)";
+"glossary_priority_note" = "Custom glossary entries always take highest priority across all engines.";
+"glossary_search_placeholder" = "Search source or translation";
+"glossary_source_placeholder" = "Original English text";
+"glossary_target_placeholder" = "Preferred translation";
+
+"icon_style_glass" = "Glass Icon";
+
+"label_accent_tint" = "Accent Tint";
+"label_active_origin" = "Active Origin";
+"label_app_icon" = "Home Screen Icon";
+"label_app_version" = "Version";
+"label_appearance" = "Appearance";
+"label_auto_sync" = "Auto-sync on Launch";
+"label_autoplay_audio" = "Allow Audio Autoplay";
+"label_bilingual_mode" = "Display Mode";
+"label_enable_translation" = "Enable Translation";
+"label_language" = "Language";
+"label_nav_floating" = "Floating Glass Bar";
+"label_nav_position" = "Bar Position";
+"label_source_mode" = "Origin Source";
+"label_trans_cache" = "Translation Cache";
+"label_visual_engine" = "Visual Style";
+"label_web_cache" = "Web Snapshot Cache";
+"label_web_load_mode" = "Loading Mode";
+
+"mode_bilingual_dual" = "Bilingual (Original + Translation)";
+"mode_direct_trans" = "Direct Translation";
+"mode_live_online" = "Live Online";
+"mode_local_snapshot" = "Local Snapshot";
+
+"msg_backup_exported" = "Backup exported successfully";
+"msg_backup_failed" = "Backup operation failed";
+"msg_backup_invalid" = "Invalid backup JSON file";
+"msg_backup_restored" = "Progress and glossary restored";
+"msg_cache_cleared" = "Web cache cleared";
+"msg_deeplx_saved" = "DeepLX endpoint saved";
+"msg_glossary_saved" = "Glossary entry saved";
+"msg_icon_failed" = "Unable to switch app icon";
+"msg_icon_updated" = "App icon updated";
+"msg_offline" = "You appear to be offline";
+"msg_snapshot_saved" = "Snapshot created";
+"msg_sync_done" = "Offline snapshot updated";
+"msg_sync_failed" = "Sync failed, keeping local version";
+"msg_trans_cleared" = "Translation cache cleared";
+
+"nav_fullscreen" = "Full";
+"nav_pos_bottom" = "Bottom";
+"nav_pos_top" = "Top";
+"nav_reader" = "Reader";
+"nav_settings" = "Settings";
+"nav_snapshots" = "History";
+"nav_sync" = "Sync";
+
+"placeholder_deeplx_url" = "https://your-host/translate";
+
+"sec_about" = "About";
+"sec_appearance" = "Appearance & Icons";
+"sec_backup_cache" = "Backup & Cache";
+"sec_navigation" = "Navigation";
+"sec_origin" = "Origin & Updates";
+"sec_translation" = "Language & Translation";
+"sec_web_loading" = "Web Loading";
+
+"snapshot_baseline_badge" = "Baseline";
+"snapshot_baseline_label" = "1598 Official Baseline";
+"snapshot_create" = "Save Current Cache as Snapshot";
+"snapshot_create_msg" = "Enter a label to archive the current offline web version.";
+"snapshot_create_title" = "New Snapshot";
+"snapshot_default_name" = "Saved Snapshot";
+"snapshot_desc" = "Switch between archived offline builds anytime without losing your progress.";
+"snapshot_name_placeholder" = "e.g., v1.2 Stable";
+"snapshot_saved_section" = "Available Snapshots";
+
+"source_auto" = "Auto Failover";
+"source_mirror" = "China Mirror (de5.net)";
+"source_primary" = "Primary (Vercel)";
+
+"status_checking_update" = "Checking for updates…";
+"status_connecting" = "Connecting…";
+"status_selected" = "Active";
+"status_unreachable" = "Offline";
+"status_up_to_date" = "Already up to date";
+"status_update_available" = "Update available (%@)";
+
+"title_glossary" = "Custom Glossary";
+"title_settings" = "Settings";
+"title_snapshots" = "Snapshots";
+"title_syncing" = "Syncing Offline Assets";

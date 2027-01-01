@@ -1,0 +1,142 @@
+"action_add" = "添加";
+"action_cancel" = "取消";
+"action_check_update" = "一键检查更新";
+"action_clear" = "清理";
+"action_clear_all" = "清空缓存";
+"action_clear_trans_cache" = "清理翻译缓存";
+"action_clear_web_cache" = "清空网页缓存";
+"action_delete" = "删除";
+"action_done" = "完成";
+"action_exit_fullscreen" = "退出全屏";
+"action_export_backup" = "导出备份 (JSON)";
+"action_import_backup" = "导入备份 (JSON)";
+"action_prepare_share" = "生成分享备份文件";
+"action_probe_engines" = "测试翻译引擎连通性";
+"action_probe_origins" = "测试主备源延迟";
+"action_restore" = "确认恢复";
+"action_retry" = "重试";
+"action_save" = "保存";
+"action_save_deeplx" = "保存接口地址";
+"action_share_backup" = "分享备份文件";
+"action_sync_update" = "立即同步更新";
+"action_update" = "更新";
+
+"appearance_dark" = "深色";
+"appearance_light" = "浅色";
+"appearance_system" = "跟随系统";
+
+"confirm_clear_trans_msg" = "将删除已缓存的在线翻译结果，但不会影响你的自定义词条。";
+"confirm_clear_trans_title" = "清理翻译缓存？";
+"confirm_clear_web_msg" = "将清空已下载的网页更新和翻译缓存，并恢复为内置 1598 初始版本。";
+"confirm_clear_web_title" = "清空离线网页缓存？";
+"confirm_import_msg" = "备份时间：%@\n包含 %d 项网页进度记录和 %d 条自定义词条。恢复将覆盖当前本地数据。";
+"confirm_import_title" = "恢复学习进度与词库？";
+
+"desc_backup_cross_platform" = "导出的 JSON 备份与安卓版《最后的账本》完全互通，可跨设备恢复。";
+"desc_icon_ios26" = "支持 iOS 26+ 桌面透明/液态玻璃分层动态图标，可随时切换风格。";
+"desc_live_online" = "直接从选定站点源实时加载网页内容，主源异常时自动切换备用源。";
+"desc_local_snapshot" = "通过内置自定义协议直接读取离线资源，打开飞快且支持无网阅读。";
+"desc_translation_priority" = "优先级：自定义词条 → 内置 1,327 条词库 → 磁盘缓存 → 所选在线引擎。";
+
+"engine_auto" = "智能自动（内置 + 在线兜底）";
+"engine_builtin" = "仅使用内置词库";
+"engine_deeplx" = "DeepLX（自定义接口）";
+"engine_frosted_glass" = "磨砂玻璃 (iOS 18)";
+"engine_google" = "Google 翻译";
+"engine_liquid_glass" = "液态玻璃 (iOS 26+)";
+"engine_mymemory" = "MyMemory";
+"engine_off" = "关闭翻译";
+"engine_youdao" = "有道翻译";
+
+"glossary_add_header" = "添加或修改词条";
+"glossary_empty_desc" = "添加自定义译文后，将优先覆盖内置词库与在线翻译引擎结果。";
+"glossary_empty_title" = "暂无自定义词条";
+"glossary_entries_header" = "已保存词条 (%d)";
+"glossary_priority_note" = "自定义词条在所有翻译引擎中均拥有最高优先级。";
+"glossary_search_placeholder" = "搜索原文或译文";
+"glossary_source_placeholder" = "英文原文";
+"glossary_target_placeholder" = "自定义译文";
+
+"icon_style_glass" = "玻璃图标";
+
+"label_accent_tint" = "强调色";
+"label_active_origin" = "当前站点源";
+"label_app_icon" = "桌面动态图标";
+"label_app_version" = "版本";
+"label_appearance" = "外观模式";
+"label_auto_sync" = "启动时自动同步";
+"label_autoplay_audio" = "允许音频自动播放";
+"label_bilingual_mode" = "显示模式";
+"label_enable_translation" = "启用翻译";
+"label_language" = "界面与目标语言";
+"label_nav_floating" = "悬浮玻璃导航栏";
+"label_nav_position" = "导航栏位置";
+"label_source_mode" = "站点源选择";
+"label_trans_cache" = "翻译缓存";
+"label_visual_engine" = "视觉材质";
+"label_web_cache" = "网页缓存大小";
+"label_web_load_mode" = "加载模式";
+
+"mode_bilingual_dual" = "双语对照（原文 + 译文）";
+"mode_direct_trans" = "直接译文";
+"mode_live_online" = "在线直连";
+"mode_local_snapshot" = "本地快照";
+
+"msg_backup_exported" = "备份导出成功";
+"msg_backup_failed" = "备份操作失败";
+"msg_backup_invalid" = "无法识别该备份 JSON 文件";
+"msg_backup_restored" = "进度与自定义词条已恢复";
+"msg_cache_cleared" = "网页缓存已清空";
+"msg_deeplx_saved" = "DeepLX 接口已保存";
+"msg_glossary_saved" = "自定义词条已保存";
+"msg_icon_failed" = "切换桌面图标失败";
+"msg_icon_updated" = "桌面图标已切换";
+"msg_offline" = "当前处于离线状态";
+"msg_snapshot_saved" = "已保存历史快照";
+"msg_sync_done" = "离线快照已更新";
+"msg_sync_failed" = "同步失败，已保留本地版本";
+"msg_trans_cleared" = "翻译缓存已清理";
+
+"nav_fullscreen" = "全屏";
+"nav_pos_bottom" = "底部";
+"nav_pos_top" = "顶部";
+"nav_reader" = "阅读";
+"nav_settings" = "设置";
+"nav_snapshots" = "快照";
+"nav_sync" = "同步";
+
+"placeholder_deeplx_url" = "https://your-host/translate";
+
+"sec_about" = "关于";
+"sec_appearance" = "外观与图标";
+"sec_backup_cache" = "备份与缓存";
+"sec_navigation" = "导航栏";
+"sec_origin" = "主备源与更新";
+"sec_translation" = "语言与多引擎翻译";
+"sec_web_loading" = "网页加载";
+
+"snapshot_baseline_badge" = "基线";
+"snapshot_baseline_label" = "1598 官方基线版";
+"snapshot_create" = "保存当前缓存为快照";
+"snapshot_create_msg" = "输入快照名称，便于后续随时回滚切换。";
+"snapshot_create_title" = "新建快照";
+"snapshot_default_name" = "手动快照";
+"snapshot_desc" = "可随时在不同离线版本之间切换，不会清除你的阅读进度。";
+"snapshot_name_placeholder" = "例如：稳定版备份";
+"snapshot_saved_section" = "可用快照";
+
+"source_auto" = "自动测速切换";
+"source_mirror" = "国内镜像 (de5.net)";
+"source_primary" = "官方主源 (Vercel)";
+
+"status_checking_update" = "正在检查更新…";
+"status_connecting" = "正在连接…";
+"status_selected" = "当前使用";
+"status_unreachable" = "不可达";
+"status_up_to_date" = "已是最新版本";
+"status_update_available" = "发现新版本 (%@)";
+
+"title_glossary" = "自定义词条";
+"title_settings" = "设置";
+"title_snapshots" = "历史快照";
+"title_syncing" = "正在同步离线资源";

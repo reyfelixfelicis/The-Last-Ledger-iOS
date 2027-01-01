@@ -1,0 +1,142 @@
+"action_add" = "新增";
+"action_cancel" = "取消";
+"action_check_update" = "一鍵檢查更新";
+"action_clear" = "清理";
+"action_clear_all" = "清空快取";
+"action_clear_trans_cache" = "清理翻譯快取";
+"action_clear_web_cache" = "清空網頁快取";
+"action_delete" = "刪除";
+"action_done" = "完成";
+"action_exit_fullscreen" = "退出全螢幕";
+"action_export_backup" = "匯出備份 (JSON)";
+"action_import_backup" = "匯入備份 (JSON)";
+"action_prepare_share" = "產生分享備份檔案";
+"action_probe_engines" = "測試翻譯引擎連通性";
+"action_probe_origins" = "測試主備源延遲";
+"action_restore" = "確認還原";
+"action_retry" = "重試";
+"action_save" = "儲存";
+"action_save_deeplx" = "儲存介面位址";
+"action_share_backup" = "分享備份檔案";
+"action_sync_update" = "立即同步更新";
+"action_update" = "更新";
+
+"appearance_dark" = "深色";
+"appearance_light" = "淺色";
+"appearance_system" = "跟隨系統";
+
+"confirm_clear_trans_msg" = "將刪除已快取的線上翻譯結果，但不會影響你的自訂詞條。";
+"confirm_clear_trans_title" = "清理翻譯快取？";
+"confirm_clear_web_msg" = "將清空已下載的網頁更新與翻譯快取，並恢復為內建 1598 初始版本。";
+"confirm_clear_web_title" = "清空離線網頁快取？";
+"confirm_import_msg" = "備份時間：%@\n包含 %d 項網頁進度紀錄與 %d 條自訂詞條。還原將覆蓋目前本機資料。";
+"confirm_import_title" = "還原學習進度與詞庫？";
+
+"desc_backup_cross_platform" = "匯出的 JSON 備份與安卓版《最後的帳本》完全互通，可跨裝置還原。";
+"desc_icon_ios26" = "支援 iOS 26+ 桌面透明/液態玻璃分層動態圖示，可隨時切換風格。";
+"desc_live_online" = "直接從選定站點源即時載入網頁內容，主源異常時自動切換備用源。";
+"desc_local_snapshot" = "透過內建自訂協定直接讀取離線資源，開啟飛快並支援無網閱讀。";
+"desc_translation_priority" = "優先級：自訂詞條 → 內建 1,327 條詞庫 → 磁碟快取 → 所選線上引擎。";
+
+"engine_auto" = "智慧自動（內建 + 線上備援）";
+"engine_builtin" = "僅使用內建詞庫";
+"engine_deeplx" = "DeepLX（自訂介面）";
+"engine_frosted_glass" = "磨砂玻璃 (iOS 18)";
+"engine_google" = "Google 翻譯";
+"engine_liquid_glass" = "液態玻璃 (iOS 26+)";
+"engine_mymemory" = "MyMemory";
+"engine_off" = "關閉翻譯";
+"engine_youdao" = "有道翻譯";
+
+"glossary_add_header" = "新增或修改詞條";
+"glossary_empty_desc" = "新增自訂譯文後，將優先覆蓋內建詞庫與線上翻譯引擎結果。";
+"glossary_empty_title" = "暫無自訂詞條";
+"glossary_entries_header" = "已儲存詞條 (%d)";
+"glossary_priority_note" = "自訂詞條在所有翻譯引擎中皆擁有最高優先級。";
+"glossary_search_placeholder" = "搜尋原文或譯文";
+"glossary_source_placeholder" = "英文原文";
+"glossary_target_placeholder" = "自訂譯文";
+
+"icon_style_glass" = "玻璃圖示";
+
+"label_accent_tint" = "強調色";
+"label_active_origin" = "目前站點源";
+"label_app_icon" = "桌面動態圖示";
+"label_app_version" = "版本";
+"label_appearance" = "外觀模式";
+"label_auto_sync" = "啟動時自動同步";
+"label_autoplay_audio" = "允許音訊自動播放";
+"label_bilingual_mode" = "顯示模式";
+"label_enable_translation" = "啟用翻譯";
+"label_language" = "介面與目標語言";
+"label_nav_floating" = "懸浮玻璃導覽列";
+"label_nav_position" = "導覽列位置";
+"label_source_mode" = "站點源選擇";
+"label_trans_cache" = "翻譯快取";
+"label_visual_engine" = "視覺材質";
+"label_web_cache" = "網頁快取大小";
+"label_web_load_mode" = "載入模式";
+
+"mode_bilingual_dual" = "雙語對照（原文 + 譯文）";
+"mode_direct_trans" = "直接譯文";
+"mode_live_online" = "線上直連";
+"mode_local_snapshot" = "本機快照";
+
+"msg_backup_exported" = "備份匯出成功";
+"msg_backup_failed" = "備份操作失敗";
+"msg_backup_invalid" = "無法識別該備份 JSON 檔案";
+"msg_backup_restored" = "進度與自訂詞條已還原";
+"msg_cache_cleared" = "網頁快取已清空";
+"msg_deeplx_saved" = "DeepLX 介面已儲存";
+"msg_glossary_saved" = "自訂詞條已儲存";
+"msg_icon_failed" = "切換桌面圖示失敗";
+"msg_icon_updated" = "桌面圖示已切換";
+"msg_offline" = "目前處於離線狀態";
+"msg_snapshot_saved" = "已儲存歷史快照";
+"msg_sync_done" = "離線快照已更新";
+"msg_sync_failed" = "同步失敗，已保留本機版本";
+"msg_trans_cleared" = "翻譯快取已清理";
+
+"nav_fullscreen" = "全螢幕";
+"nav_pos_bottom" = "底部";
+"nav_pos_top" = "頂部";
+"nav_reader" = "閱讀";
+"nav_settings" = "設定";
+"nav_snapshots" = "快照";
+"nav_sync" = "同步";
+
+"placeholder_deeplx_url" = "https://your-host/translate";
+
+"sec_about" = "關於";
+"sec_appearance" = "外觀與圖示";
+"sec_backup_cache" = "備份與快取";
+"sec_navigation" = "導覽列";
+"sec_origin" = "主備源與更新";
+"sec_translation" = "語言與多引擎翻譯";
+"sec_web_loading" = "網頁載入";
+
+"snapshot_baseline_badge" = "基線";
+"snapshot_baseline_label" = "1598 官方基線版";
+"snapshot_create" = "儲存目前快取為快照";
+"snapshot_create_msg" = "輸入快照名稱，方便日後隨時回溯切換。";
+"snapshot_create_title" = "新建快照";
+"snapshot_default_name" = "手動快照";
+"snapshot_desc" = "可隨時在不同離線版本之間切換，不會清除你的閱讀進度。";
+"snapshot_name_placeholder" = "例如：穩定版備份";
+"snapshot_saved_section" = "可用快照";
+
+"source_auto" = "自動測速切換";
+"source_mirror" = "中國鏡像 (de5.net)";
+"source_primary" = "官方主源 (Vercel)";
+
+"status_checking_update" = "正在檢查更新…";
+"status_connecting" = "正在連線…";
+"status_selected" = "目前使用";
+"status_unreachable" = "無法連線";
+"status_up_to_date" = "已是最新版本";
+"status_update_available" = "發現新版本 (%@)";
+
+"title_glossary" = "自訂詞條";
+"title_settings" = "設定";
+"title_snapshots" = "歷史快照";
+"title_syncing" = "正在同步離線資源";

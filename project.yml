@@ -1,0 +1,82 @@
+name: TheLastLedger
+options:
+  bundleIdPrefix: com.aistudio.lastledger
+  deploymentTarget:
+    iOS: "18.0"
+  xcodeVersion: "26.0"
+  developmentLanguage: zh-Hans
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: minimal
+    TARGETED_DEVICE_FAMILY: "1,2"
+    SUPPORTS_MACCATALYST: NO
+    MARKETING_VERSION: "1.2.0"
+    CURRENT_PROJECT_VERSION: "1"
+
+targets:
+  TheLastLedger:
+    type: application
+    platform: iOS
+    sources:
+      - path: TheLastLedger
+        excludes:
+          - "Resources/**"
+          - "Icons/**"
+      - path: TheLastLedger/Resources
+        type: folder
+        buildPhase: resources
+      - path: TheLastLedger/Icons/AppIcon.icon
+        type: file
+        buildPhase: resources
+      - path: TheLastLedger/Icons/CompassSlate.icon
+        type: file
+        buildPhase: resources
+      - path: TheLastLedger/Icons/CompassIvory.icon
+        type: file
+        buildPhase: resources
+      - path: TheLastLedger/Icons/CompassIndigo.icon
+        type: file
+        buildPhase: resources
+    info:
+      path: TheLastLedger/Info.plist
+      properties:
+        CFBundleDisplayName: "The Last Ledger"
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleDevelopmentRegion: zh-Hans
+        CFBundleLocalizations:
+          - zh-Hans
+          - zh-Hant
+          - en
+        UILaunchScreen: {}
+        UIApplicationSupportsIndirectInputEvents: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UIStatusBarStyle: UIStatusBarStyleDefault
+        ITSAppUsesNonExemptEncryption: false
+        LSSupportsOpeningDocumentsInPlace: true
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.aistudio.lastledger.ios
+        PRODUCT_NAME: TheLastLedger
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS: YES
+        ASSETCATALOG_COMPILER_OTHER_FLAGS: "--enable-icon-stack-fallback-generation=enabled"
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_PREVIEWS: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UIRequiresFullScreen: NO
+        SWIFT_EMIT_LOC_STRINGS: NO
